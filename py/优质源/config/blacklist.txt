@@ -40,3 +40,6 @@ hlscdn.liangtv.cn
 101.66.199.139
 live.wjyanghu.com
 epg.pw
+mg.hmysapp.cn
+101.66.199.40
+fuxin.yunjifei.top
