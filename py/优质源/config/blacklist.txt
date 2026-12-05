@@ -38,3 +38,5 @@ hlscdn.liangtv.cn
 58.54.146.106
 104.152.209.49
 101.66.199.139
+live.wjyanghu.com
+epg.pw
