@@ -32,3 +32,7 @@ shangyan-livod-cdn.cmsrict.com
 121.29.157.210
 124.90.45.52
 iptv.raind.fun
+bp-resource-dfl.bestv.cn
+124.165.188.116
+113.98.11.46
+113.90.154.189
