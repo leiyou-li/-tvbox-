@@ -13,3 +13,6 @@ go.kdsvip.top
 112.64.108.59
 lbds.us.ci
 epg.pw
+bp-resource-dfl.bestv.cn
+114.241.110.52
+119.39.9.8
