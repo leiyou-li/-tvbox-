@@ -16,3 +16,6 @@ epg.pw
 bp-resource-dfl.bestv.cn
 114.241.110.52
 119.39.9.8
+222.169.85.8
+live.wjyanghu.com
+lunbo.ottiptv.cc
