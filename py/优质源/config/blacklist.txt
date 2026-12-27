@@ -36,3 +36,5 @@ play1-qk.nmtv.cn
 dxtx.hntv.tv
 newcntv.qcloudcdn.com
 stream2.jlntv.cn
+120.237.39.10
+218.13.170.98
