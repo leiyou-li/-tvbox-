@@ -29,3 +29,10 @@ plzysm.cn
 112.27.5.218
 58.54.146.106
 120.238.84.45
+live-master.jlntv.cn
+123.207.224.130
+play1-qk.nmtv.cn
+121.29.157.84
+dxtx.hntv.tv
+newcntv.qcloudcdn.com
+stream2.jlntv.cn
